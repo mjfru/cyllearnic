@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router-dom";
-import ToggleScript from "./ToggleScript";
+// import ToggleScript from "./ToggleScript";
 
 const ActivityNav = () => {
 	const { language } = useParams();
@@ -18,10 +18,10 @@ const ActivityNav = () => {
 					<button type="button" className="btn btn-primary activity-link">Quiz</button>
 				</Link>
 			</div>
-			<div className="toggle-container">
+			{/* <div className="toggle-container"> */}
         {/* Move to Navbar eventually and group with Dark/Light mode toggle */}
-				<ToggleScript />
-			</div>
+				{/* <ToggleScript /> */}
+			{/* </div> */}
 		</>
 	);
 };

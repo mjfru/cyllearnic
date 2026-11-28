@@ -1,4 +1,5 @@
 import { Link, useNavigate } from "react-router-dom";
+import ToggleScript from "./ToggleScript";
 
 const Header = () => {
 	const navigate = useNavigate();
@@ -26,7 +27,6 @@ const Header = () => {
 				<Link to="/about" className="navigation-link">
 					About
 				</Link>
-
 				<div className="language-nav-container language-link">
 					<label htmlFor="language-select">Learn: </label>
 					<select
@@ -52,10 +52,13 @@ const Header = () => {
 							Ukrainian
 						</option>
 					</select>
+					<div className="header-toggles">
+						<ToggleScript />
+					</div>
 				</div>
 			</nav>
 			{/* <i className="fa-solid fa-sun fa-fw sun-icon"></i> */}
-      {/* <i className="fa-solid fa-moon fa-fw moon-icon"></i> */}
+			{/* <i className="fa-solid fa-moon fa-fw moon-icon"></i> */}
 		</header>
 	);
 };
