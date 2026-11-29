@@ -53,7 +53,9 @@ const Header = () => {
 						</option>
 					</select>
 					<div className="header-toggles">
-						<ToggleScript />
+						<div className="cursive-toggle-container">
+							<ToggleScript />
+						</div>
 					</div>
 				</div>
 			</nav>
