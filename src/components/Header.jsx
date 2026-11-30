@@ -52,13 +52,12 @@ const Header = () => {
 							Ukrainian
 						</option>
 					</select>
-					<div className="header-toggles">
-						<div className="cursive-toggle-container">
-							<ToggleScript />
-						</div>
-					</div>
+					<div className="header-toggles"></div>
 				</div>
 			</nav>
+			<div className="toggle-container">
+				<ToggleScript />
+			</div>
 			{/* <i className="fa-solid fa-sun fa-fw sun-icon"></i> */}
 			{/* <i className="fa-solid fa-moon fa-fw moon-icon"></i> */}
 		</header>
