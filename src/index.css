@@ -58,7 +58,7 @@ body {
 
 	.reg-card,
 	.flash-card {
-		min-width: 20vw;
+		min-width: 22vw;
 		background-color: red;
 	}
 
@@ -82,10 +82,10 @@ body {
 		min-width: 30vw;
 		background-color: blue;
 	}
-  
-  .nav-container {
-    display: none;
-  }
+
+	.nav-container {
+		display: none;
+	}
 
 	.activity-link {
 		margin: 0 1.5rem;
