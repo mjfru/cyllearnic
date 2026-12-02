@@ -44,6 +44,12 @@ body {
 		gap: 0.25rem;
 	}
 
+	.lang-nav-btn {
+		letter-spacing: 2px;
+		min-width: 17.5vw;
+		margin: 1rem auto;
+	}
+
 	.study-container,
 	.flashcard-container {
 		grid-template-columns: repeat(4, 1fr);
@@ -72,17 +78,6 @@ body {
 }
 
 @media only screen and (max-width: 970px) {
-	.study-container,
-	.flashcard-container {
-		grid-template-columns: repeat(3, 1fr);
-	}
-
-	.reg-card,
-	.flash-card {
-		min-width: 30vw;
-		background-color: blue;
-	}
-
 	.nav-container {
 		display: none;
 	}
@@ -90,5 +85,22 @@ body {
 	.activity-link {
 		margin: 0 1.5rem;
 		width: 6rem;
+	}
+
+	.study-container,
+	.flashcard-container {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.lang-nav-btn {
+		letter-spacing: 2px;
+		width: 27.5vw;
+		margin: 1rem auto;
+	}
+
+	.reg-card,
+	.flash-card {
+		min-width: 30vw;
+		background-color: blue;
 	}
 }
