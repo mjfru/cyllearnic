@@ -106,4 +106,59 @@ body {
 }
 
 @media only screen and (max-width: 660px) {
+	.header,
+	.footer-container {
+		width: 100%;
+		padding: 0 0.75rem;
+	}
+
+	.header {
+		height: auto;
+		min-height: 12.5vh;
+		padding-top: 0.5rem;
+		padding-bottom: 0.5rem;
+		gap: 0.5rem;
+	}
+
+	.logo-container {
+		flex: 1 1 auto;
+		min-width: 0;
+	}
+
+	.logo {
+		font-size: clamp(1.5rem, 8.5vw, 2.25rem);
+		letter-spacing: 3px;
+		padding: 2px 0.75rem;
+	}
+
+	.sub-header {
+		font-size: 0.8rem;
+		letter-spacing: 1px;
+	}
+
+	.toggle-container .form-check.form-switch {
+		display: flex;
+		flex-direction: column-reverse; /* label comes after the input in the markup, so reverse puts it on top */
+		align-items: center;
+		gap: 0.25rem;
+		padding-left: 0;
+		min-height: 0;
+		margin-bottom: 0;
+	}
+
+	.toggle-container .form-check .form-check-input {
+		float: none;
+		margin: 0;
+	}
+
+	.toggle-container .form-check-label {
+		font-size: 0.75rem;
+		text-align: center;
+		line-height: 1.1;
+	}
+
+	.footer-container {
+		height: auto;
+		padding: 0.75rem 1rem;
+	}
 }
