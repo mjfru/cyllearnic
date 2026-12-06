@@ -157,6 +157,12 @@ body {
 		line-height: 1.1;
 	}
 
+	.lang-nav-btn {
+		min-width: 40vw;
+		margin: 1rem auto;
+    height: 4.5vh;
+	}
+
 	.footer-container {
 		height: auto;
 		padding: 0.75rem 1rem;
