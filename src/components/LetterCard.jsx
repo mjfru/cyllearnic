@@ -21,7 +21,16 @@ const LetterCard = ({
 					<span className="pronunciation">{pronunciation}</span>
 				</p>
 				<p>
-					Example: <span className={fontType ? "cyrillic example-text" : "cyrillic larger-text cursive"}>{example}</span>
+					Example:{" "}
+					<span
+						className={
+							fontType
+								? "cyrillic example-text"
+								: "cyrillic larger-text cursive"
+						}
+					>
+						{example}
+					</span>
 					{/* Example: <span className="example-text">{example}</span> */}
 				</p>
 				<p>Meaning: {meaning}</p>

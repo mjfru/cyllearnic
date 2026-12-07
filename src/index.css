@@ -138,8 +138,7 @@ body {
 
 	.toggle-container .form-check.form-switch {
 		display: flex;
-		flex-direction: column-reverse; /* label comes after the input in the markup, so reverse puts it on top */
-		align-items: center;
+		flex-direction: column-reverse;
 		gap: 0.25rem;
 		padding-left: 0;
 		min-height: 0;
@@ -160,7 +159,22 @@ body {
 	.lang-nav-btn {
 		min-width: 40vw;
 		margin: 1rem auto;
-    height: 4.5vh;
+		height: 4.5vh;
+	}
+
+	.study-container,
+	.flashcard-container {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.reg-card,
+	.flash-card {
+		min-width: 43.5vw;
+		background-color: orange;
+	}
+
+	.reg-card > h4 {
+		font-size: 2rem;
 	}
 
 	.footer-container {
