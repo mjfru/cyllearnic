@@ -95,6 +95,16 @@ label {
   padding-top: .5rem;
 }
 
+.footer-container {
+	border-top: 2px solid var(--highlight-bright);
+	background-color: var(--background-footer);
+	height: 12.5vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-evenly;
+  padding-top: .5rem;
+}
+
 .footer-container h3 {
   font-size: var(--sub-header-size);
   font-style: italic;
