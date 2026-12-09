@@ -139,7 +139,8 @@ body {
 	.toggle-container .form-check.form-switch {
 		display: flex;
 		flex-direction: column-reverse;
-		gap: 0.25rem;
+		align-items: center;
+    gap: 0.25rem;
 		padding-left: 0;
 		min-height: 0;
 		margin-bottom: 0;
@@ -151,7 +152,7 @@ body {
 	}
 
 	.toggle-container .form-check-label {
-		font-size: 0.75rem;
+		font-size: 0.65rem;
 		text-align: center;
 		line-height: 1.1;
 	}
