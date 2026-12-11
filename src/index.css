@@ -180,12 +180,16 @@ body {
 
 	.quiz-card {
 		height: 25vh;
-		/* margin: 2rem 2rem 1rem 2rem; */
 		min-width: 50vw;
 	}
 
 	.quiz-card .quiz-letter {
 		font-size: 5rem;
+	}
+
+	.btn-submit {
+		margin-top: 1rem;
+		padding: 6px 12px;
 	}
 
 	.quiz-tracker-container {
