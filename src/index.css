@@ -178,6 +178,21 @@ body {
 		font-size: 2rem;
 	}
 
+	.flashcard-unique {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		width: 100%;
+	}
+
+	.flashcard-unique .flashcard-buttons {
+		position: unset;
+		right: 2.25rem;
+		display: flex;
+		gap: 0.5rem;
+	}
+
 	.quiz-card {
 		height: 25vh;
 		min-width: 50vw;
