@@ -193,6 +193,10 @@ body {
 		gap: 0.5rem;
 	}
 
+  .flashcard-buttons {
+    margin-top: 1rem;
+  }
+
 	.quiz-card {
 		height: 25vh;
 		min-width: 50vw;
