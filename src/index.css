@@ -192,13 +192,14 @@ body {
 		gap: 0.5rem;
 	}
 
-  .flashcard-buttons {
-    margin-top: 1rem;
-  }
+	.flashcard-buttons {
+		margin-top: 1rem;
+	}
 
 	.quiz-card {
-		height: 25vh;
+		height: 20vh;
 		min-width: 50vw;
+    margin: 0 1rem 2rem 0.5rem;
 	}
 
 	.quiz-card .quiz-letter {
@@ -214,6 +215,11 @@ body {
 		text-align: center;
 		margin-top: 1rem;
 		font-weight: bold;
+	}
+
+	.answer-container input {
+		width: 15rem;
+		font-size: 16px;
 	}
 
 	.footer-container {
