@@ -75,6 +75,32 @@ body {
 	.example-text {
 		font-size: 0.75rem;
 	}
+
+	.quiz-card {
+		height: 20vh;
+		min-width: 33vw;
+		margin: 0 1rem 2rem 0.5rem;
+	}
+
+	.quiz-card .quiz-letter {
+		font-size: 5rem;
+	}
+
+	.btn-submit {
+		margin-top: 1rem;
+		padding: 6px 12px;
+	}
+
+	.quiz-tracker-container {
+		text-align: center;
+		margin-top: 1rem;
+		font-weight: bold;
+	}
+
+	.answer-container input {
+		width: 20rem;
+		font-size: 16px;
+	}
 }
 
 @media only screen and (max-width: 970px) {
@@ -270,7 +296,6 @@ body {
 		.study-container,
 		.flashcard-container {
 			grid-template-columns: repeat(2, 1fr);
-
 		}
 
 		.reg-card,
