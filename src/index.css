@@ -301,7 +301,13 @@ body {
 		.reg-card,
 		.flash-card {
 			background-color: purple;
-      min-width: 47.5vw;
+			min-width: 47.5vw;
+		}
+
+		.instructions {
+			margin-top: -0.5rem;
+      font-size: .75rem;
+      width: 80%;
 		}
 	}
 }
