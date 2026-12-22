@@ -1,3 +1,7 @@
+:root {
+  --card-gap: 0.5rem;
+}
+
 h1,
 h2 {
 	text-align: center;
@@ -90,9 +94,9 @@ input[type="checkbox"] {
 .flashcard-container {
 	display: grid;
 	grid-template-columns: repeat(5, 1fr);
-	gap: 0.5rem;
+	gap: var(--card-gap);
 	margin: 1rem;
-	justify-items: center;
+	justify-items: stretch;
 }
 
 .flashcard-bar-container {
@@ -121,9 +125,9 @@ input[type="checkbox"] {
   gap: 0.5rem;
 }
 
-.flashcard-container {
+/* .flashcard-container {
   gap: 2rem;
-}
+} */
 
 .instructions {
   text-align: center;

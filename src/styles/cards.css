@@ -1,14 +1,22 @@
+:root {
+  --card-height: 15rem;
+  --card-padding: 25px;
+}
+
 .reg-card {
-	padding: 25px;
+	padding: var(--card-padding);
 	border: var(--card-border);
 }
 
 .reg-card,
 .flash-card {
+  width: 100%;
+  min-width: 0;
+  height: var(--card-height);
+  min-height: 28vh;
+  /* max-width: 15vw;
+	min-width: 15vw; */
 	border-radius: var(--border-radius);
-	min-height: 28vh;
-  max-width: 15vw;
-	min-width: 15vw;
 	text-align: center;
 }
 
