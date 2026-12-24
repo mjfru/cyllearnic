@@ -92,7 +92,7 @@ label {
 	display: flex;
 	flex-direction: column;
 	justify-content: space-evenly;
-  padding-top: .5rem;
+	padding-top: 0.5rem;
 }
 
 .footer-container {
@@ -102,20 +102,20 @@ label {
 	display: flex;
 	flex-direction: column;
 	justify-content: space-evenly;
-  padding-top: .5rem;
+	padding-top: 0.5rem;
 }
 
 .footer-container h3 {
-  font-size: var(--sub-header-size);
-  font-style: italic;
-  color: var(--primary-text);
+	font-size: var(--sub-header-size);
+	font-style: italic;
+	color: var(--primary-text);
 }
 
 .footer-container p {
 	color: var(--highlight-bright);
-  font-size: .8rem;
+	font-size: 0.8rem;
 	text-decoration: underline;
-  letter-spacing: 1px;
+	letter-spacing: 1px;
 }
 
 .personal-link-container {
@@ -128,20 +128,10 @@ label {
 	text-decoration: none;
 	letter-spacing: 1.75px;
 	font-weight: bold;
-  font-size: .9rem;
-  color: var(--background-header);
+	font-size: 0.9rem;
+	color: var(--background-header);
 }
 
 .personal-link-container a:hover {
-  text-decoration: underline;
+	text-decoration: underline;
 }
-
-
-/* Tablets */
-@media only screen and (min-width: 481px) and (max-width: 1024px) {}
-
-/* Larger phones / smaller tablets */
-@media only screen and (max-width: 970px) {}
-
-/* Phones */
-@media only screen and (max-width: 660px) {}
