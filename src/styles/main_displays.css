@@ -125,10 +125,6 @@ input[type="checkbox"] {
   gap: 0.5rem;
 }
 
-/* .flashcard-container {
-  gap: 2rem;
-} */
-
 .instructions {
   text-align: center;
   color: var(--primary-text);
