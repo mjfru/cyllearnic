@@ -14,8 +14,6 @@
   min-width: 0;
   height: var(--card-height);
   min-height: 28vh;
-  /* max-width: 15vw;
-	min-width: 15vw; */
 	border-radius: var(--border-radius);
 	text-align: center;
 }
@@ -29,8 +27,6 @@
 .cursive {
 	font-family: var(--cyrillic-cursive);
 	font-weight: bold;
-	/* margin-top: 1rem; */
-	/* margin-bottom: 1.5rem; */
 }
 
 /* For cursive toggle on example usage */
